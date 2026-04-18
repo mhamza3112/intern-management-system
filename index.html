@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intern Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h1>Intern Management System</h1>
+
+<div class="form">
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="department" placeholder="Department">
+    <input id="task" placeholder="Task">
+
+    <select id="status">
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+    </select>
+
+    <input id="feedback" placeholder="Feedback">
+
+    <button onclick="addIntern()">Add Intern</button>
+</div>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Task</th>
+            <th>Status</th>
+            <th>Feedback</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="table"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
