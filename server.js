@@ -10,7 +10,7 @@ app.use(cors());
 /* =========================
    MongoDB Atlas Connection
 ========================= */
-mongoose.connect("mongodb+srv://hamza3112:2552gfhgf11%2A3rd@cluster0.bgdlcz9.mongodb.net/internDB?retryWrites=true&w=majority")
+mongoose.connect("mongodb+srv://username: password@cluster0.bgdlcz9.mongodb.net/internDB?retryWrites=true&w=majority")
 .then(() => console.log("MongoDB Connected"))
 .catch(err => console.log("DB Error:", err));
 
